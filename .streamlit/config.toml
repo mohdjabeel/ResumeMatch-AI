@@ -1,0 +1,19 @@
+[theme]
+font = "sans serif"
+baseRadius = "large"
+buttonRadius = "full"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#6C5CE7"
+backgroundColor = "#F7F6FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#262238"
+borderColor = "#E8E5F0"
+
+[theme.dark]
+primaryColor = "#6C5CE7"
+backgroundColor = "#12111A"
+secondaryBackgroundColor = "#211F2B"
+textColor = "#F3F1F8"
+borderColor = "#393544"
